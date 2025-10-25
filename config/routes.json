@@ -1,0 +1,5 @@
+{
+  "/hello": "Hello from Service A!",
+  "/status": "Gateway running fine",
+  "/time": "System time request"
+}

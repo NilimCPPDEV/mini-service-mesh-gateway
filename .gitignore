@@ -1,0 +1,24 @@
+@"
+# ---- Build artifacts ----
+build/
+*.exe
+*.obj
+*.o
+*.pdb
+*.dll
+*.log
+
+# ---- CMake ----
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ---- VS Code ----
+.vscode/
+
+# ---- Temporary / backup ----
+*.tmp
+*.bak
+*.user
+"@ | Out-File -Encoding UTF8 .gitignore
